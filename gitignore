@@ -1,0 +1,34 @@
+# Virtual Environments
+myenv/
+venv/
+.venv/
+env/
+
+# Environment variables & API keys
+.env
+.env.*
+*.pem
+*.key
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# RAG / Local Vector Databases & Data (uncomment if you don't want to push large files)
+# chroma_db/
+# faiss_index/
+# *.sqlite3
+# *.db
+
+# IDEs & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+

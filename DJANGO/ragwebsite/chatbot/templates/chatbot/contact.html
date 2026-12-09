@@ -1,0 +1,403 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Contact Us | Shree Enterprises - Wire Nails</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            color: #263746;
+        }
+
+        .contact-header {
+            background: linear-gradient(120deg, #263746, #1769aa);
+        }
+
+        .contact-card {
+            border: none;
+            border-radius: 12px;
+        }
+
+        .contact-info {
+            background: #f1f4f7;
+            border-radius: 12px;
+            padding: 30px;
+            height: 100%;
+        }
+
+        .info-title {
+            color: #1769aa;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #17232e;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="{% url 'index' %}">
+            SHREE ENTERPRISES
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navMenu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'index' %}">
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'about' %}">
+                        About Us
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'training' %}">
+                        Products & Services
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="{% url 'contact' %}">
+                        Contact Us
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- HEADER -->
+
+<header class="contact-header text-white text-center py-5">
+
+    <div class="container">
+
+        <h1 class="display-5 fw-bold">
+            Contact Shree Enterprises
+        </h1>
+
+        <p class="lead">
+            Contact us for quality wire nails, product details and bulk orders.
+        </p>
+
+    </div>
+
+</header>
+
+
+<!-- CONTACT SECTION -->
+
+<section class="container py-5">
+
+    <div class="row g-5">
+
+        <!-- BUSINESS INFORMATION -->
+
+        <div class="col-md-6">
+
+            <div class="contact-info">
+
+                <h2 class="fw-bold mb-4">
+                    Get in Touch
+                </h2>
+
+                <p>
+                    Welcome to <strong>Shree Enterprises</strong>.
+                    We are focused on supplying good-quality wire nails
+                    for construction, carpentry, furniture and hardware applications.
+                </p>
+
+                <hr>
+
+                <h5 class="info-title">Our Products</h5>
+
+                <p>
+                    1 Inch, 2 Inch, 3 Inch and 4 Inch Wire Nails
+                </p>
+
+                <h5 class="info-title">Location</h5>
+
+                <p>
+                    Nagpur, Maharashtra, India
+                </p>
+
+                <h5 class="info-title">Business Enquiries</h5>
+
+                <p>
+                    For product prices, bulk orders, dealer enquiries
+                    and regular supply requirements, contact our team.
+                </p>
+
+                <h5 class="info-title">Customer Categories</h5>
+
+                <ul>
+                    <li>Hardware Shops</li>
+                    <li>Construction Contractors</li>
+                    <li>Builders</li>
+                    <li>Carpenters</li>
+                    <li>Wholesale Dealers</li>
+                </ul>
+
+                <hr>
+
+                <p class="mb-2">
+                    <strong>Business Name:</strong> Shree Enterprises
+                </p>
+
+                <p class="mb-0">
+                    <strong>Product Range:</strong> Quality Wire Nails
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- ENQUIRY FORM -->
+
+        <div class="col-md-6">
+
+            <div class="card contact-card shadow-sm">
+
+                <div class="card-body p-4">
+
+                    <h3 class="fw-bold mb-3">
+                        Send a Product Enquiry
+                    </h3>
+
+                    <p class="text-muted">
+                        Fill out the form below to enquire about our products.
+                    </p>
+
+                    <form id="contactForm">
+
+                        <div class="mb-3">
+
+                            <label for="name" class="form-label">
+                                Full Name
+                            </label>
+
+                            <input type="text"
+                                   id="name"
+                                   class="form-control"
+                                   placeholder="Enter your name"
+                                   required>
+
+                        </div>
+
+
+                        <div class="mb-3">
+
+                            <label for="email" class="form-label">
+                                Email Address
+                            </label>
+
+                            <input type="email"
+                                   id="email"
+                                   class="form-control"
+                                   placeholder="Enter your email"
+                                   required>
+
+                        </div>
+
+
+                        <div class="mb-3">
+
+                            <label for="phone" class="form-label">
+                                Mobile Number
+                            </label>
+
+                            <input type="tel"
+                                   id="phone"
+                                   class="form-control"
+                                   placeholder="Enter your mobile number"
+                                   pattern="[0-9]{10}"
+                                   maxlength="10"
+                                   required>
+
+                        </div>
+
+
+                        <div class="mb-3">
+
+                            <label for="customerType" class="form-label">
+                                Customer Type
+                            </label>
+
+                            <select id="customerType" class="form-select" required>
+
+                                <option value="">Select customer type</option>
+                                <option>Hardware Shop</option>
+                                <option>Construction Contractor</option>
+                                <option>Builder</option>
+                                <option>Carpenter</option>
+                                <option>Wholesale Dealer</option>
+                                <option>Individual Customer</option>
+                                <option>Other</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="mb-3">
+
+                            <label for="subject" class="form-label">
+                                Product Size
+                            </label>
+
+                            <select id="subject" class="form-select" required>
+
+                                <option value="">Select wire nail size</option>
+                                <option>1 Inch Wire Nails</option>
+                                <option>2 Inch Wire Nails</option>
+                                <option>3 Inch Wire Nails</option>
+                                <option>4 Inch Wire Nails</option>
+                                <option>Multiple Sizes</option>
+                                <option>Bulk Order Enquiry</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="mb-3">
+
+                            <label for="quantity" class="form-label">
+                                Required Quantity
+                            </label>
+
+                            <input type="text"
+                                   id="quantity"
+                                   class="form-control"
+                                   placeholder="Example: 50 kg or 100 kg">
+
+                        </div>
+
+
+                        <div class="mb-3">
+
+                            <label for="message" class="form-label">
+                                Message
+                            </label>
+
+                            <textarea id="message"
+                                      class="form-control"
+                                      rows="4"
+                                      placeholder="Write your product or order requirements"
+                                      required></textarea>
+
+                        </div>
+
+
+                        <button type="submit" class="btn btn-primary w-100">
+                            Submit Enquiry
+                        </button>
+
+                        <p id="formMessage" class="mt-3 mb-0"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CALL TO ACTION -->
+
+<section class="bg-light py-5 text-center">
+
+    <div class="container">
+
+        <h2 class="fw-bold">
+            Need Wire Nails in Bulk?
+        </h2>
+
+        <p>
+            Contact Shree Enterprises for product availability,
+            pricing and bulk order enquiries.
+        </p>
+
+        <a href="{% url 'training' %}" class="btn btn-primary">
+            View Our Products
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="text-white text-center py-3">
+
+    <p class="mb-0">
+        &copy; 2026 Shree Enterprises. All Rights Reserved.
+    </p>
+
+    <small>
+        Quality Wire Nails | 1 Inch to 4 Inch
+    </small>
+
+</footer>
+
+
+<!-- FORM SCRIPT -->
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    document.getElementById("formMessage").textContent =
+        "Thank you for contacting Shree Enterprises! Your form is currently a demo. Django integration is required to save or send your enquiry.";
+
+    document.getElementById("formMessage").className =
+        "text-success mt-3 mb-0";
+
+});
+
+</script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+{% include "chatbot/chatbot_widget.html" %}
+
+</body>
+</html>

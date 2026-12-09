@@ -1,0 +1,348 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SHREE ENTERPRISES | Quality Wire Nails</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            color: #263238;
+        }
+
+        .navbar {
+            background-color: #172b3a;
+        }
+
+        .navbar-brand {
+            color: #ffffff !important;
+            letter-spacing: 1px;
+        }
+
+        .hero {
+            background: linear-gradient(120deg, #172b3a, #28618d);
+            color: white;
+            padding: 110px 0;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+        }
+
+        .section-title {
+            color: #173b56;
+        }
+
+        .product-card {
+            border: none;
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .product-icon {
+            font-size: 55px;
+            color: #28618d;
+        }
+
+        .quality-section {
+            background-color: #f1f5f8;
+        }
+
+        .cta-section {
+            background: #173b56;
+            color: white;
+        }
+
+        footer {
+            background: #172b3a;
+            color: white;
+        }
+
+        .btn-steel {
+            background: #28618d;
+            color: white;
+        }
+
+        .btn-steel:hover {
+            background: #1c4567;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="{% url 'index' %}">
+            SHREE ENTERPRISES
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="{% url 'index' %}">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'about' %}">About Us</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'training' %}">Products & Services</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'contact' %}">Contact Us</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero text-center">
+    <div class="container">
+
+        <h1 class="fw-bold">
+            Strong Nails. Reliable Quality.
+        </h1>
+
+        <p class="lead mt-4">
+            SHREE ENTERPRISES – Your Trusted Wire Nail Supplier
+        </p>
+
+        <p>
+            Quality wire nails for construction, carpentry,
+            furniture and hardware requirements.
+        </p>
+
+        <a href="{% url 'training' %}" class="btn btn-light btn-lg mt-3">
+            Explore Our Products
+        </a>
+
+        <a href="{% url 'contact' %}" class="btn btn-outline-light btn-lg mt-3">
+            Contact Us
+        </a>
+
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="container py-5">
+
+    <div class="text-center mb-5">
+        <h2 class="fw-bold section-title">Welcome to SHREE ENTERPRISES</h2>
+
+        <p class="text-secondary">
+            Your reliable partner for quality wire nails.
+        </p>
+    </div>
+
+    <div class="row align-items-center">
+
+        <div class="col-md-6">
+            <h3 class="section-title">Quality You Can Trust</h3>
+
+            <p>
+                SHREE ENTERPRISES is focused on supplying quality
+                wire nails for construction, carpentry, furniture
+                and general hardware applications.
+            </p>
+
+            <p>
+                We aim to provide dependable products, reliable
+                service and customer satisfaction.
+            </p>
+
+            <a href="{% url 'about' %}" class="btn btn-steel">
+                Know More About Us
+            </a>
+        </div>
+
+        <div class="col-md-6 text-center mt-4 mt-md-0">
+            <div class="p-5 rounded shadow-sm bg-light">
+                <div class="product-icon">🔩</div>
+                <h3 class="fw-bold mt-3">SHREE ENTERPRISES</h3>
+                <p class="mb-0">Wire Nails & Hardware Products</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- PRODUCTS SECTION -->
+<section class="quality-section py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold section-title">Our Wire Nail Range</h2>
+
+            <p class="text-secondary">
+                Available sizes to meet different customer requirements.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-3 col-sm-6">
+                <div class="card product-card shadow-sm h-100 text-center">
+                    <div class="card-body p-4">
+                        <div class="product-icon">🔩</div>
+                        <h4 class="fw-bold mt-3">1 Inch Nails</h4>
+                        <p>Suitable for small carpentry and light fixing applications.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <div class="card product-card shadow-sm h-100 text-center">
+                    <div class="card-body p-4">
+                        <div class="product-icon">🔩</div>
+                        <h4 class="fw-bold mt-3">2 Inch Nails</h4>
+                        <p>Useful for general woodwork and furniture applications.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <div class="card product-card shadow-sm h-100 text-center">
+                    <div class="card-body p-4">
+                        <div class="product-icon">🔩</div>
+                        <h4 class="fw-bold mt-3">3 Inch Nails</h4>
+                        <p>Suitable for construction and heavier carpentry work.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <div class="card product-card shadow-sm h-100 text-center">
+                    <div class="card-body p-4">
+                        <div class="product-icon">🔩</div>
+                        <h4 class="fw-bold mt-3">4 Inch Nails</h4>
+                        <p>For applications requiring longer wire nails.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="text-center mt-4">
+            <a href="{% url 'training' %}" class="btn btn-steel btn-lg">
+                View All Products
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- CUSTOMER SECTION -->
+<section class="container py-5">
+
+    <div class="text-center mb-4">
+        <h2 class="fw-bold section-title">Who We Serve</h2>
+        <p class="text-secondary">Serving different wire nail requirements.</p>
+    </div>
+
+    <div class="row text-center g-4">
+
+        <div class="col-md-3">
+            <h5>Hardware Shops</h5>
+            <p>For regular product supply requirements.</p>
+        </div>
+
+        <div class="col-md-3">
+            <h5>Builders & Contractors</h5>
+            <p>For construction-related requirements.</p>
+        </div>
+
+        <div class="col-md-3">
+            <h5>Carpenters</h5>
+            <p>For furniture and woodworking applications.</p>
+        </div>
+
+        <div class="col-md-3">
+            <h5>Wholesale Buyers</h5>
+            <p>For bulk wire nail enquiries.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- QUALITY SECTION -->
+<section class="quality-section py-5 text-center">
+
+    <div class="container">
+
+        <h2 class="fw-bold section-title">Our Commitment</h2>
+
+        <p class="mt-3">
+            Quality products | Reliable service | Customer satisfaction
+        </p>
+
+        <p>
+            We work towards building long-term relationships
+            with our customers through dependable service.
+        </p>
+
+    </div>
+</section>
+
+<!-- CONTACT CTA -->
+<section class="cta-section py-5 text-center">
+
+    <div class="container">
+
+        <h2 class="fw-bold">Looking for Quality Wire Nails?</h2>
+
+        <p class="lead mt-3">
+            Contact SHREE ENTERPRISES for product and bulk order enquiries.
+        </p>
+
+        <a href="{% url 'contact' %}" class="btn btn-light btn-lg mt-3">
+            Enquire Now
+        </a>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center py-4">
+
+    <div class="container">
+
+        <h5 class="fw-bold">SHREE ENTERPRISES</h5>
+
+        <p class="mb-1">Wire Nails & Hardware Products</p>
+        <p class="mb-1">Nagpur, Maharashtra, India</p>
+
+        <p class="mb-0">
+            &copy; 2026 SHREE ENTERPRISES. All Rights Reserved.
+        </p>
+
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+{% include "chatbot/chatbot_widget.html" %}
+
+</body>
+</html>

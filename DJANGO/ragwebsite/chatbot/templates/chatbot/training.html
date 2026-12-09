@@ -1,0 +1,496 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Products & Services | Shree Enterprises</title>
+
+    <meta name="description" content="Explore quality wire nails from 1 inch to 4 inches at Shree Enterprises. Contact us for product and bulk order enquiries.">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            color: #263746;
+        }
+
+        .product-header {
+            background: linear-gradient(120deg, #263746, #1769aa);
+        }
+
+        .product-card {
+            border: none;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .product-size {
+            font-size: 35px;
+            font-weight: bold;
+            color: #1769aa;
+        }
+
+        .product-icon {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .quality-section {
+            background: #f1f4f7;
+        }
+
+        .quality-box {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            height: 100%;
+        }
+
+        .cta-section {
+            background: #263746;
+            color: white;
+        }
+
+        footer {
+            background: #17232e;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="{% url 'index' %}">
+            SHREE ENTERPRISES
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navMenu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'index' %}">
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'about' %}">
+                        About Us
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="{% url 'training' %}">
+                        Products & Services
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'contact' %}">
+                        Contact Us
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- HEADER -->
+
+<header class="product-header text-white text-center py-5">
+
+    <div class="container">
+
+        <h1 class="display-5 fw-bold">
+            Our Products & Services
+        </h1>
+
+        <p class="lead">
+            Quality Wire Nails for Construction, Carpentry and Hardware Applications
+        </p>
+
+        <p>
+            Available Sizes: 1 Inch | 2 Inch | 3 Inch | 4 Inch
+        </p>
+
+    </div>
+
+</header>
+
+
+<!-- INTRODUCTION -->
+
+<section class="container py-5 text-center">
+
+    <h2 class="fw-bold">
+        Quality Wire Nails by Shree Enterprises
+    </h2>
+
+    <p class="text-secondary mt-3">
+        Shree Enterprises focuses on supplying good-quality wire nails
+        in different sizes for various construction and woodworking needs.
+    </p>
+
+    <p>
+        We cater to hardware shops, contractors, builders, carpenters,
+        dealers and individual customers.
+    </p>
+
+</section>
+
+
+<!-- PRODUCT CATALOGUE -->
+
+<section class="quality-section py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 class="fw-bold">
+                Our Wire Nail Range
+            </h2>
+
+            <p class="text-muted">
+                Choose the size according to your requirements.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+            <!-- 1 INCH -->
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="card product-card shadow-sm h-100">
+
+                    <div class="card-body text-center p-4">
+
+                        <div class="product-icon">🔩</div>
+
+                        <h3 class="product-size">1 Inch</h3>
+
+                        <h5>Wire Nails</h5>
+
+                        <p>
+                            Suitable for small woodworking,
+                            furniture and carpentry applications.
+                        </p>
+
+                        <a href="{% url 'contact' %}"
+                           class="btn btn-outline-primary mt-2">
+
+                            Enquire Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- 2 INCH -->
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="card product-card shadow-sm h-100">
+
+                    <div class="card-body text-center p-4">
+
+                        <div class="product-icon">🔩</div>
+
+                        <h3 class="product-size">2 Inch</h3>
+
+                        <h5>Wire Nails</h5>
+
+                        <p>
+                            Suitable for furniture making,
+                            wood joining and carpentry work.
+                        </p>
+
+                        <a href="{% url 'contact' %}"
+                           class="btn btn-outline-primary mt-2">
+
+                            Enquire Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- 3 INCH -->
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="card product-card shadow-sm h-100">
+
+                    <div class="card-body text-center p-4">
+
+                        <div class="product-icon">🔩</div>
+
+                        <h3 class="product-size">3 Inch</h3>
+
+                        <h5>Wire Nails</h5>
+
+                        <p>
+                            Suitable for construction,
+                            wooden structures and general applications.
+                        </p>
+
+                        <a href="{% url 'contact' %}"
+                           class="btn btn-outline-primary mt-2">
+
+                            Enquire Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- 4 INCH -->
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="card product-card shadow-sm h-100">
+
+                    <div class="card-body text-center p-4">
+
+                        <div class="product-icon">🔩</div>
+
+                        <h3 class="product-size">4 Inch</h3>
+
+                        <h5>Wire Nails</h5>
+
+                        <p>
+                            Suitable for heavy woodwork
+                            and construction applications.
+                        </p>
+
+                        <a href="{% url 'contact' %}"
+                           class="btn btn-outline-primary mt-2">
+
+                            Enquire Now
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- QUALITY FEATURES -->
+
+<section class="container py-5">
+
+    <div class="text-center mb-5">
+
+        <h2 class="fw-bold">
+            Our Quality Commitment
+        </h2>
+
+        <p class="text-secondary">
+            We focus on providing dependable products and service.
+        </p>
+
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+
+            <div class="quality-box shadow-sm text-center">
+
+                <h4>Good Quality</h4>
+
+                <p>
+                    Focus on supplying good-quality
+                    wire nails for customer requirements.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="col-md-4">
+
+            <div class="quality-box shadow-sm text-center">
+
+                <h4>Multiple Sizes</h4>
+
+                <p>
+                    Different wire nail sizes from
+                    1 inch to 4 inches.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="col-md-4">
+
+            <div class="quality-box shadow-sm text-center">
+
+                <h4>Reliable Service</h4>
+
+                <p>
+                    Customer-focused service and
+                    dependable product supply.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- APPLICATIONS -->
+
+<section class="quality-section py-5">
+
+    <div class="container text-center">
+
+        <h2 class="fw-bold">
+            Applications of Wire Nails
+        </h2>
+
+        <div class="row g-4 mt-3">
+
+            <div class="col-md-3">
+                <div class="quality-box">
+                    <h5>Construction</h5>
+                    <p>General building and wooden structures.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="quality-box">
+                    <h5>Carpentry</h5>
+                    <p>Wood joining and carpentry work.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="quality-box">
+                    <h5>Furniture</h5>
+                    <p>Furniture making and woodworking.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="quality-box">
+                    <h5>Hardware</h5>
+                    <p>Hardware shops and general supply.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- BULK ORDER SECTION -->
+
+<section class="cta-section py-5 text-center">
+
+    <div class="container">
+
+        <h2 class="fw-bold">
+            Looking for Wire Nails in Bulk?
+        </h2>
+
+        <p class="lead mt-3">
+            Contact Shree Enterprises for product details,
+            pricing, availability and bulk order enquiries.
+        </p>
+
+        <a href="{% url 'contact' %}"
+           class="btn btn-light btn-lg mt-3">
+
+            Send Product Enquiry
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="text-white text-center py-4">
+
+    <div class="container">
+
+        <h5 class="fw-bold">
+            SHREE ENTERPRISES
+        </h5>
+
+        <p>
+            Quality Wire Nails | 1 Inch to 4 Inch
+        </p>
+
+        <p class="mb-0">
+            &copy; 2026 Shree Enterprises. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+{% include "chatbot/chatbot_widget.html" %}
+
+</body>
+</html>

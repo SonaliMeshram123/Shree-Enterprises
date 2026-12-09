@@ -1,0 +1,532 @@
+
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>About Us | Shree Enterprises</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+        }
+
+        /* Navigation */
+        .navbar-brand {
+            letter-spacing: 1px;
+        }
+
+        /* Header */
+        .about-header {
+            background: linear-gradient(135deg, #263746, #1769aa);
+            padding: 75px 0;
+        }
+
+        /* Highlight Box */
+        .highlight-box {
+            border-left: 5px solid #1769aa;
+        }
+
+        /* Product Images */
+        .product-card {
+            border: none;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .product-img {
+            width: 100%;
+            height: 300px;
+            object-fit: contain;
+            padding: 15px;
+            background: #f8f9fa;
+        }
+
+        /* Product Range */
+        .range-card {
+            border: none;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .range-card:hover {
+            background-color: #eaf3fc;
+            transform: translateY(-4px);
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: #f1f5f9;
+        }
+
+        footer {
+            background: #212529;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<!-- ================= NAVIGATION BAR ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="{% url 'index' %}">
+            SHREE ENTERPRISES
+        </a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navMenu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'index' %}">
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="{% url 'about' %}">
+                        About Us
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'training' %}">
+                        Products & Services
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="{% url 'contact' %}">
+                        Contact Us
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- ================= HEADER SECTION ================= -->
+
+<header class="about-header text-white text-center">
+
+    <div class="container">
+
+        <h1 class="display-5 fw-bold">
+            About Shree Enterprises
+        </h1>
+
+        <p class="lead mt-3">
+            Quality Wire Nails | Strong Products | Reliable Service
+        </p>
+
+    </div>
+
+</header>
+
+
+<!-- ================= ABOUT SECTION ================= -->
+
+<section class="container py-5">
+
+    <div class="row g-4">
+
+        <!-- Company Information -->
+
+        <div class="col-lg-7">
+
+            <h2 class="fw-bold mb-4">
+                Who We Are
+            </h2>
+
+            <p>
+                Welcome to <strong>Shree Enterprises</strong>,
+                your trusted destination for quality wire nails
+                and reliable product supply.
+            </p>
+
+            <p>
+                We focus on providing good-quality wire nails
+                suitable for construction, carpentry, furniture
+                work, woodwork and other industrial and
+                commercial applications.
+            </p>
+
+            <p>
+                Our product range includes wire nails in
+                different sizes from 1 inch to 4 inches,
+                catering to the requirements of hardware shops,
+                contractors, builders, carpenters and other customers.
+            </p>
+
+            <h3 class="mt-4 fw-bold">
+                What We Offer
+            </h3>
+
+            <ul class="lh-lg">
+
+                <li>1 Inch Wire Nails</li>
+
+                <li>2 Inch Wire Nails</li>
+
+                <li>3 Inch Wire Nails</li>
+
+                <li>4 Inch Wire Nails</li>
+
+                <li>Good-quality and durable wire nails</li>
+
+                <li>Reliable product supply and customer service</li>
+
+                <li>Bulk and regular supply enquiries</li>
+
+            </ul>
+
+        </div>
+
+
+        <!-- Mission Vision -->
+
+        <div class="col-lg-5">
+
+            <div class="bg-light rounded p-4 h-100 highlight-box">
+
+                <h3 class="fw-bold">
+                    Our Mission
+                </h3>
+
+                <p>
+                    Our mission is to provide good-quality
+                    wire nails with dependable service,
+                    competitive pricing and customer satisfaction.
+                </p>
+
+                <hr>
+
+                <h3 class="fw-bold">
+                    Our Vision
+                </h3>
+
+                <p>
+                    To build Shree Enterprises as a trusted name
+                    in the wire nail industry through product
+                    quality, customer relationships and reliable supply.
+                </p>
+
+                <hr>
+
+                <h3 class="fw-bold">
+                    Why Choose Us?
+                </h3>
+
+                <ul>
+
+                    <li>Multiple nail sizes from 1 to 4 inches</li>
+
+                    <li>Focus on product quality</li>
+
+                    <li>Customer-oriented service</li>
+
+                    <li>Bulk order enquiries</li>
+
+                    <li>Reliable business relationships</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= WIRE NAIL IMAGE GALLERY ================= -->
+
+<section class="py-5 bg-light">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 class="fw-bold">
+                Our Wire Nail Products
+            </h2>
+
+            <p class="text-muted">
+                Quality wire nails for construction,
+                carpentry and industrial applications.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4 justify-content-center">
+
+
+            <!-- FIRST IMAGE -->
+
+            <div class="col-md-5">
+
+                <div class="card product-card shadow h-100">
+
+                    <img
+                       src="{% static 'chatbot/neil1.jpg' %}"
+                        class="product-img"
+                        alt="Shree Enterprises Wire Nails"
+                    >
+
+                    <div class="card-body text-center">
+
+                        <h4 class="fw-bold">
+                            Wire Nails
+                        </h4>
+
+                        <p class="text-muted">
+                            Strong and durable wire nails
+                            for multiple applications.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- SECOND IMAGE -->
+
+            <div class="col-md-5">
+
+                <div class="card product-card shadow h-100">
+
+                    <img
+                        src="{% static 'chatbot/neil2.jpg' %}"
+                        class="product-img"
+                        alt="Shree Enterprises Nail Products"
+                    >
+
+                    <div class="card-body text-center">
+
+                        <h4 class="fw-bold">
+                            Premium Nail Range
+                        </h4>
+
+                        <p class="text-muted">
+                            Wire nail products for hardware
+                            shops and bulk customers.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PRODUCT RANGE ================= -->
+
+<section class="py-5 text-center">
+
+    <div class="container">
+
+        <h2 class="fw-bold">
+            Our Wire Nail Range
+        </h2>
+
+        <p class="text-muted">
+            Choosing the right nail size for your requirements.
+        </p>
+
+
+        <div class="row g-3 mt-4">
+
+
+            <div class="col-md-3 col-6">
+
+                <div class="card range-card shadow-sm p-3 h-100">
+
+                    <h4 class="fw-bold text-primary">
+                        1 Inch
+                    </h4>
+
+                    <p class="mb-0">
+                        Wire Nails
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-3 col-6">
+
+                <div class="card range-card shadow-sm p-3 h-100">
+
+                    <h4 class="fw-bold text-primary">
+                        2 Inch
+                    </h4>
+
+                    <p class="mb-0">
+                        Wire Nails
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-3 col-6">
+
+                <div class="card range-card shadow-sm p-3 h-100">
+
+                    <h4 class="fw-bold text-primary">
+                        3 Inch
+                    </h4>
+
+                    <p class="mb-0">
+                        Wire Nails
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-3 col-6">
+
+                <div class="card range-card shadow-sm p-3 h-100">
+
+                    <h4 class="fw-bold text-primary">
+                        4 Inch
+                    </h4>
+
+                    <p class="mb-0">
+                        Wire Nails
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <a href="{% url 'training' %}"
+           class="btn btn-primary mt-4 px-4">
+
+            Explore Our Products
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT SECTION ================= -->
+
+<section class="contact-section py-5 text-center">
+
+    <div class="container">
+
+        <h2 class="fw-bold">
+            Looking for Quality Wire Nails?
+        </h2>
+
+        <p class="mt-3">
+            Contact Shree Enterprises for product details,
+            pricing and bulk order enquiries.
+        </p>
+
+        <a href="{% url 'contact' %}"
+           class="btn btn-primary btn-lg mt-2">
+
+            Contact Us
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="text-white text-center py-4">
+
+    <div class="container">
+
+        <h5 class="fw-bold">
+            SHREE ENTERPRISES
+        </h5>
+
+        <p class="mb-1">
+            Quality Wire Nails | 1 Inch to 4 Inch
+        </p>
+
+        <small>
+            &copy; 2026 Shree Enterprises.
+            All Rights Reserved.
+        </small>
+
+    </div>
+
+</footer>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+
+<!-- CHATBOT -->
+
+{% include "chatbot/chatbot_widget.html" %}
+
+
+</body>
+
+</html>
+
